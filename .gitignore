@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+.ipynb_checkpoints/
+data.nc
+CNN_checkpoints/
+ConvLSTM_UNet_CNN_checkpoints/
+ConvLSTM_UNet_CNN_year_checkpoints/
+__pycache__/
+*.pyc
